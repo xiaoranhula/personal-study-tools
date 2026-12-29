@@ -1,0 +1,3 @@
+Pikafish WASM build (community): https://github.com/brianhliou/pikafish-wasm
+Official Pikafish source and GPL-3.0 license: https://github.com/official-pikafish/Pikafish
+Official releases: https://github.com/official-pikafish/Pikafish/releases
